@@ -4,118 +4,87 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Kenneth Sumang is a senior software engineer in Metro Manila with 8+ years of experience in enterprise software, e-commerce, and application modernization.">
-  <meta name="theme-color" content="#f7f8f4">
+  <meta name="theme-color" content="#ffffff">
   <title>Kenneth Sumang | Senior Software Engineer</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header" id="top">
-    <div class="shell header-inner">
-      <a class="monogram" href="#top" aria-label="Kenneth Sumang, home">KS</a>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a class="nav-contact" href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main" class="shell">
-    <section class="hero" aria-labelledby="name">
-      <div>
-        <p class="eyebrow">Senior Software Engineer</p>
-        <h1 id="name">Kenneth<br>Sumang</h1>
-        <p class="intro">I build and modernize enterprise and e-commerce applications, with a focus on full-stack development, application architecture, and test automation.</p>
-        <div class="actions">
-          <a class="button button-primary" href="#work">View my work</a>
-          <a class="button button-secondary" href="./linkedin/">LinkedIn</a>
-        </div>
+  <main id="main">
+    <header class="intro" id="top">
+      <h1>Kenneth Sumang</h1>
+      <p class="byline">Senior Software Engineer <span class="location">Pasig City, Metro Manila</span></p>
+      <p class="summary">I have 8+ years of experience building and modernizing enterprise and e-commerce applications, with a focus on full-stack development, application architecture, and test automation.</p>
+      <div class="contact-links" id="contact">
+        <a href="mailto:work@kennethsumang.com">work@kennethsumang.com</a>
+        <a href="./linkedin/">LinkedIn</a>
       </div>
+    </header>
 
-      <dl class="hero-facts">
-        <div>
-          <dt class="eyebrow">Engineering experience</dt>
-          <dd class="fact-number">8+ <span>years</span></dd>
-        </div>
-        <div>
-          <dt class="eyebrow">Based in</dt>
-          <dd class="fact-location">Pasig City, Metro Manila</dd>
-        </div>
-      </dl>
+    <section id="certifications" aria-labelledby="certifications-title">
+      <h2 id="certifications-title">Certifications</h2>
+      <ul class="certifications" role="list">
+        <li>
+          <a href="https://www.credly.com/badges/fd8ddc34-f24d-4f11-90ca-ba0b290248e3/linked_in">Claude Certified Developer – Foundations</a>
+          <span class="detail">Anthropic · 2026</span>
+        </li>
+        <li>
+          <a href="https://www.credly.com/badges/4ff4760e-e9d0-4860-8072-e8e162f8f05c/linked_in_profile">Claude Certified Associate – Foundations</a>
+          <span class="detail">Anthropic · 2026</span>
+        </li>
+        <li>
+          <a href="https://www.credly.com/badges/95627021-1eea-47be-9720-bd400a10d291/linked_in_profile">Technology Architect Associate</a>
+          <span class="detail">Accenture · 2024</span>
+        </li>
+      </ul>
     </section>
 
-    <section id="work" class="section" aria-labelledby="work-title">
+    <section id="work" aria-labelledby="work-title">
       <h2 id="work-title">Selected work</h2>
-      <div class="work-grid">
-        <article class="work-card">
-          <p class="eyebrow">Accenture · SAP SuccessFactors</p>
+      <div class="entries">
+        <article>
           <h3>Enterprise document generation</h3>
-          <p>I led the migration of critical modules from React to SAPUI5, cutting load times by about <strong>50%</strong>. I also built and maintained Playwright tests for key workflows to improve release reliability.</p>
-          <ul class="tags" aria-label="Technologies">
-            <li>SAPUI5</li>
-            <li>React</li>
-            <li>Express</li>
-            <li>Playwright</li>
-          </ul>
+          <p class="detail">Accenture</p>
+          <p class="description">I led the migration of critical modules from React to SAPUI5, cutting load times by about 50%. I also built and maintained Playwright tests for key workflows to improve release reliability.</p>
+          <p class="detail stack">SAP SuccessFactors, SAPUI5, React, Express, Playwright</p>
         </article>
-        <article class="work-card">
-          <p class="eyebrow">Accenture · Azure OpenAI</p>
+        <article>
           <h3>AI-powered technology architecture tool</h3>
-          <p>I led development of the Express backend, helped shape the PostgreSQL schema, and set coding standards. I worked with designers to implement the interface and mentored a junior developer.</p>
-          <ul class="tags" aria-label="Technologies">
-            <li>Next.js</li>
-            <li>Express</li>
-            <li>PostgreSQL</li>
-            <li>Azure OpenAI</li>
-          </ul>
+          <p class="detail">Accenture</p>
+          <p class="description">I led development of the Express backend, helped shape the PostgreSQL schema, and set coding standards. I worked with designers to implement the interface and mentored a junior developer.</p>
+          <p class="detail stack">Next.js, Express, PostgreSQL, Azure OpenAI</p>
         </article>
       </div>
     </section>
 
-    <section id="experience" class="section" aria-labelledby="experience-title">
+    <section id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">Experience</h2>
-      <ol class="timeline">
+      <ol class="entries" role="list">
         <li>
-          <p class="period">2023–Present</p>
-          <div>
-            <p class="organization">Accenture</p>
-            <h3>Technology Architecture Senior Analyst</h3>
-            <p>Led modernization and test automation for an enterprise SAP application. Served as the subject-matter expert for a critical component, led knowledge transfers, and guided developers through code reviews.</p>
-          </div>
+          <h3>Technology Architecture Senior Analyst</h3>
+          <p class="detail">Accenture · 2023–Present</p>
+          <p class="description">Led modernization and test automation for an enterprise SAP application. Served as the subject-matter expert for a critical component, led knowledge transfers, and guided developers through code reviews.</p>
         </li>
         <li>
-          <p class="period">2021–2023</p>
-          <div>
-            <p class="organization">Cafe24 Philippines</p>
-            <h3>Senior Web Developer</h3>
-            <p>Led development of HR, payroll, scheduling, and internal management systems using Laravel, Vue.js, React, and MySQL. Managed production releases and mentored three junior developers.</p>
-          </div>
+          <h3>Senior Web Developer</h3>
+          <p class="detail">Cafe24 Philippines · 2021–2023</p>
+          <p class="description">Led development of HR, payroll, scheduling, and internal management systems using Laravel, Vue.js, React, and MySQL. Managed production releases and mentored three junior developers.</p>
         </li>
         <li>
-          <p class="period">2018–2021</p>
-          <div>
-            <p class="organization">Cafe24 Philippines</p>
-            <h3>Web Developer</h3>
-            <p>Built customer rewards, shipping eligibility, and analytics tools. Improved performance with Redis caching and background jobs, and modernized legacy applications with reusable Composer packages and single sign-on.</p>
-          </div>
+          <h3>Web Developer</h3>
+          <p class="detail">Cafe24 Philippines · 2018–2021</p>
+          <p class="description">Built customer rewards, shipping eligibility, and analytics tools. Improved performance with Redis caching and background jobs, and modernized legacy applications with reusable Composer packages and single sign-on.</p>
         </li>
         <li>
-          <p class="period">2017</p>
-          <div>
-            <p class="organization">Curo Teknika Inc.</p>
-            <h3>Application Developer Intern</h3>
-            <p>Built time-tracking and payroll features for attendance and salary calculations using Zend Framework and MySQL.</p>
-          </div>
+          <h3>Application Developer Intern</h3>
+          <p class="detail">Curo Teknika Inc. · 2017</p>
+          <p class="description">Built time-tracking and payroll features for attendance and salary calculations using Zend Framework and MySQL.</p>
         </li>
       </ol>
     </section>
 
-    <section id="skills" class="section" aria-labelledby="skills-title">
+    <section id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Technical skills</h2>
-      <dl class="skills-grid">
+      <dl class="skills">
         <div>
           <dt>Frontend</dt>
           <dd>JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt, SAPUI5, jQuery</dd>
@@ -139,41 +108,11 @@
       </dl>
     </section>
 
-    <section class="section credentials" aria-label="Certifications and education">
-      <div>
-        <h2>Certifications</h2>
-        <ul class="certifications">
-          <li>
-            <a href="https://www.credly.com/badges/fd8ddc34-f24d-4f11-90ca-ba0b290248e3/linked_in">Claude Certified Developer – Foundations</a>
-            <p>Anthropic · 2026</p>
-          </li>
-          <li>
-            <a href="https://www.credly.com/badges/4ff4760e-e9d0-4860-8072-e8e162f8f05c/linked_in_profile">Claude Certified Associate – Foundations</a>
-            <p>Anthropic · 2026</p>
-          </li>
-          <li>
-            <a href="https://www.credly.com/badges/95627021-1eea-47be-9720-bd400a10d291/linked_in_profile">Technology Architect Associate</a>
-            <p>Accenture · 2024</p>
-          </li>
-        </ul>
-      </div>
-      <div>
-        <h2>Education</h2>
-        <p class="degree">Bachelor of Science in Computer Science</p>
-        <p>Polytechnic University of the Philippines</p>
-        <p class="period">2014–2018</p>
-      </div>
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <h3>Bachelor of Science in Computer Science</h3>
+      <p class="detail">Polytechnic University of the Philippines · 2014–2018</p>
     </section>
   </main>
-
-  <footer id="contact" class="site-footer">
-    <div class="shell footer-inner">
-      <div>
-        <h2>Get in touch</h2>
-        <a class="email" href="mailto:work@kennethsumang.com">work@kennethsumang.com</a>
-      </div>
-      <a class="button button-secondary" href="./linkedin/">Connect on LinkedIn</a>
-    </div>
-  </footer>
 </body>
 </html>
