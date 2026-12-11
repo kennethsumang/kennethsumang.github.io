@@ -151,22 +151,31 @@ a:focus-visible {
   letter-spacing: -.03em;
 }
 
-section {
+main > section {
   margin-top: 2.5rem;
   padding-top: 1.75rem;
   border-top: 1px solid var(--line);
 }
 
-.credential-panel {
+.profile-grid {
+  align-items: start;
+  margin-top: 2.5rem;
+}
+
+.profile-grid > section {
   padding: clamp(1rem, 4vw, 1.5rem);
   border: 1px solid var(--line);
-  border-left: .2rem solid var(--accent);
   border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.profile-grid .credential-panel {
+  border-left: .2rem solid var(--accent);
   background: var(--accent-soft);
 }
 
-.credential-panel h2 {
-  margin-bottom: .5rem;
+.profile-grid h2 {
+  margin-bottom: .75rem;
 }
 
 .certifications, .entries {
@@ -181,13 +190,21 @@ section {
 }
 
 .certifications a {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: .1rem 1rem;
-  padding-block: .5rem;
+  display: block;
+  padding-block: .65rem;
   text-decoration: none;
+}
+
+.certifications li:first-child a {
+  padding-top: 0;
+}
+
+.certifications li:last-child a {
+  padding-bottom: 0;
+}
+
+.certifications .detail {
+  display: block;
 }
 
 .credential-name {
@@ -201,7 +218,7 @@ section {
   text-decoration-color: currentColor;
 }
 
-.work-grid {
+.profile-grid, .work-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: .85rem;
@@ -251,17 +268,16 @@ h3 + .detail {
 
 .skills {
   display: grid;
-  gap: .75rem;
-}
-
-.skills > div {
-  display: grid;
-  grid-template-columns: 10.5rem 1fr;
-  gap: .1rem .75rem;
+  gap: .6rem;
 }
 
 .skills dt {
   font-weight: 650;
+}
+
+.skills dd {
+  color: var(--muted);
+  font-size: .875rem;
 }
 
 @media (max-width: 34rem) {
@@ -272,22 +288,10 @@ h3 + .detail {
   .location::before {
     content: none;
   }
-
-  .certifications a {
-    display: block;
-  }
-
-  .certifications .detail {
-    display: block;
-  }
-
-  .skills > div {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 40rem) {
-  .work-grid {
+  .profile-grid, .work-grid {
     grid-template-columns: 1fr;
   }
 }
