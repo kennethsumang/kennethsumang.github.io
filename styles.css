@@ -99,18 +99,57 @@ a:focus-visible {
 }
 
 .contact-links a {
-  padding: .45rem .75rem;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
   border: 1px solid var(--line);
   border-radius: .4rem;
   background: var(--surface);
-  font-size: .9rem;
-  font-weight: 600;
   text-decoration: none;
 }
 
 .contact-links a:hover {
+  border-color: var(--accent);
   background: var(--accent-soft);
-  text-decoration: underline;
+}
+
+.mail-icon {
+  position: relative;
+  box-sizing: border-box;
+  width: 1.25rem;
+  height: .95rem;
+  overflow: hidden;
+  border: 1.5px solid currentColor;
+  border-radius: .2rem;
+}
+
+.mail-icon::before {
+  content: "";
+  position: absolute;
+  top: -.4rem;
+  left: 50%;
+  width: .8rem;
+  height: .8rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.linkedin-icon {
+  display: grid;
+  place-items: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: .14rem;
+  background: var(--accent);
+  color: var(--surface);
+  font-size: .8rem;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -.03em;
+}
 }
 
 section {
